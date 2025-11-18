@@ -26,3 +26,15 @@ def factorial(n: int) -> int:
 if __name__ == "__main__":
     digits = int(input("How many digits of pi do you want? "))
     print(compute_pi(digits))
+
+
+import time
+
+def clock_counter(seconds):
+    for i in range(1, seconds + 1):
+        print(f"Count: {i}")
+        time.sleep(1)
+
+if __name__ == "__main__":
+    duration = int(input("Enter number of seconds to count: "))
+    clock_counter(duration)
